@@ -11,7 +11,12 @@
         "Speed": 71,
         "SpAttack": 65,
         "SpDefense": 50
-      }
+      },
+      "Abilities": [
+        "ABILITY_TANGLED_FEET",
+        "ABILITY_BIG_PECKS",
+        "ABILITY_GALE_WINGS"
+      ]
     }
   },
   "LevelUpMoves": [
