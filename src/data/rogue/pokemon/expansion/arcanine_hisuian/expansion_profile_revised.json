@@ -1,0 +1,28 @@
+{
+  "BuildSettings": {
+    "TutorMoves": "MERGE"
+  },
+  "PerSpecies": {
+    "SPECIES_ARCANINE_HISUIAN": {
+      "Abilities": [
+        "ABILITY_INTIMIDATE",
+        "ABILITY_FIRE_MANE",
+        "ABILITY_ROCK_HEAD"
+      ],
+      "BaseStats": {
+        "HP": 95,
+        "Attack": 140,
+        "Defense": 80,
+        "Speed": 105,
+        "SpAttack": 55,
+        "SpDefense": 80
+      }
+    }
+  },
+  "TutorMoves": [
+    "MOVE_HONE_CLAWS",
+    "MOVE_SWORDS_DANCE",
+    "MOVE_BULK_UP",
+    "MOVE_VICTORY_DANCE"
+  ]
+}
