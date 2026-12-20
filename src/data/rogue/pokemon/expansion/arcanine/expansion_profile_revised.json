@@ -2,7 +2,31 @@
   "BuildSettings": {
     "TutorMoves": "MERGE"
   },
+  "PerSpecies": {
+    "SPECIES_ARCANINE": {
+      "Types": [
+        "TYPE_FIRE",
+        "TYPE_FIGHTING"
+      ],
+      "Abilities": [
+        "ABILITY_INTIMIDATE",
+        "ABILITY_FIRE_MANE",
+        "ABILITY_FUR_COAT"
+      ],
+      "BaseStats": {
+        "HP": 95,
+        "Attack": 120,
+        "Defense": 80,
+        "Speed": 115,
+        "SpAttack": 55,
+        "SpDefense": 90
+      }
+    }
+  },
   "TutorMoves": [
-    "MOVE_HONE_CLAWS"
+    "MOVE_HONE_CLAWS",
+    "MOVE_SWORDS_DANCE",
+    "MOVE_BULK_UP",
+    "MOVE_VICTORY_DANCE"
   ]
 }
