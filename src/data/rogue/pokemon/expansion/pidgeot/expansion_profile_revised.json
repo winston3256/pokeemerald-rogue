@@ -13,7 +13,12 @@
         "Speed": 101,
         "SpAttack": 115,
         "SpDefense": 70
-      }
+      },
+      "Abilities": [
+        "ABILITY_TANGLED_FEET",
+        "ABILITY_BIG_PECKS",
+        "ABILITY_GALE_WINGS"
+      ]
     },
     "SPECIES_PIDGEOT_MEGA": {
       "BaseStats": {
@@ -121,7 +126,10 @@
     }
   ],
   "TutorMoves": [
-    "MOVE_DUAL_WINGBEAT"
+    "MOVE_DUAL_WINGBEAT",
+    "MOVE_BLIZZARD",
+    "MOVE_THUNDER",
+    "MOVE_FOCUS_BLAST"
   ],
   "CompetitiveSets": [
     {
